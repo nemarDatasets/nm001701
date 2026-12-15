@@ -1,0 +1,39 @@
+# Modality-specific predictive templates in pre-stimulus EEG activity
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: Modality-specific predictive templates in pre-stimulus EEG activity. This deposit contains 41 participant(s); 205 EEG recording(s); task(s): calib. Source record: https://zenodo.org/records/19595833.
+The dataset includes raw EEG recordings collected during a perceptual decision-making task involving anticipatory cues for auditory and visual stimuli. Folder Structure The dataset is organized by participant: [participant ID]/ participantID_calib_000[block number].eeg participantID_calib_000[block number].vhdr participantID_calib_000[block number].vmrk ... participantID_test_000[block number].eeg participantID_test_000[block number].vhdr participantID_test_000[block number].vmrk ... Description Each folder contains all data for a single participant (whose ID is the folder name). Each participant completed two phases: calibXXXX: calibration phase testXXXX: main experimental phase Each phase contains multiple recording blocks: 4 calibration bloacks and 3 test blocks Data Format EEG data are stored in BrainVision format, consisting of three files per recording: .eeg → raw signal data .vhdr → header file (metadata, channel info, sampling rate) .vmrk → marker file (event triggers) These files should always be kept together. Recording Parameters Sampling rate: 1000 Hz Number of channels: 32 Electrode layout: standard 10–20 system Reference: FCz Relevant event markers Marker Description 
+
+This BIDS dataset contains 205 recordings (205 BrainVision) from 41 subject labels, 21.2 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Hoxha, Isabelle, Chevallier, Sylvain, Delorme, Arnaud, Amorim, Michel-Ange. "Modality-specific predictive templates in pre-stimulus EEG activity". https://zenodo.org/records/19595833. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
+Upstream record: Modality-specific predictive templates in pre-stimulus EEG activity, https://doi.org/10.5281/zenodo.19595833 (CC-BY-4.0), retrieved 2026-12-06.
+Associated publication: https://doi.org/10.1016/j.neuropsychologia.2026.109486
+Participant count: the upstream record's description states no participant count (its other files or its paper may); the 41 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+
+## What was converted
+- Every EEG/physiological recording in BrainVision format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
+- BrainVision files (header, marker and data file) are copied apart from file renaming and the references between the three files (anonymisation edits, if any were made, are listed below); the markers are also listed in `events.tsv`.
+
+## What was left out
+174 upstream recording file(s) whose path marks them as test, pilot, demo, dummy, practice or training recordings (not participants) were not converted.
+Files of the upstream record that are not recordings are not part of this deposit: everything in the 1 upstream archive(s) other than the recording files. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 1000.0 Hz.
+
+## Licence and ethics status (2026-12-06)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: The experiment was approved by the Comité d'Ethique de la Recherche Paris-Saclay, under the application number 321. (elsevier_xml:10.1016/j.neuropsychologia.2026.109486).
+
+## At a glance
+
+- 41 participant(s); 205 EEG recording(s); task(s): calib; device (sidecar): Brain Products; sampling 1000.0 Hz (conversion is signal-identical; details in Conversion above).

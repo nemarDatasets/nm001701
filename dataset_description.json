@@ -1,0 +1,28 @@
+{
+  "Name": "Modality-specific predictive templates in pre-stimulus EEG activity",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Hoxha, Isabelle",
+    "Chevallier, Sylvain",
+    "Delorme, Arnaud",
+    "Amorim, Michel-Ange"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.19595833",
+      "URL": "https://zenodo.org/records/19595833"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.neuropsychologia.2026.109486",
+    "https://zenodo.org/records/19595833",
+    "https://doi.org/10.1101/2023.09.27.559806"
+  ],
+  "EthicsApprovals": [
+    "The experiment was approved by the Comité d'Ethique de la Recherche Paris-Saclay, under the application number 321. (elsevier_xml:10.1016/j.neuropsychologia.2026.109486)"
+  ],
+  "Version": "1.0.2",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
