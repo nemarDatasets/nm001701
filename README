@@ -2,15 +2,16 @@
 
 ## What this dataset is
 
-BIDS (raw) EEG dataset: Modality-specific predictive templates in pre-stimulus EEG activity. This deposit contains 41 participant(s); 205 EEG recording(s); task(s): calib. Source record: https://zenodo.org/records/19595833.
-The dataset includes raw EEG recordings collected during a perceptual decision-making task involving anticipatory cues for auditory and visual stimuli. Folder Structure The dataset is organized by participant: [participant ID]/ participantID_calib_000[block number].eeg participantID_calib_000[block number].vhdr participantID_calib_000[block number].vmrk ... participantID_test_000[block number].eeg participantID_test_000[block number].vhdr participantID_test_000[block number].vmrk ... Description Each folder contains all data for a single participant (whose ID is the folder name). Each participant completed two phases: calibXXXX: calibration phase testXXXX: main experimental phase Each phase contains multiple recording blocks: 4 calibration bloacks and 3 test blocks Data Format EEG data are stored in BrainVision format, consisting of three files per recording: .eeg → raw signal data .vhdr → header file (metadata, channel info, sampling rate) .vmrk → marker file (event triggers) These files should always be kept together. Recording Parameters Sampling rate: 1000 Hz Number of channels: 32 Electrode layout: standard 10–20 system Reference: FCz Relevant event markers Marker Description 
+BIDS (raw) EEG dataset: Modality-specific predictive templates in pre-stimulus EEG activity (**calibration-only subset**). This deposit contains 41 participant(s); 205 EEG recording(s); task(s): `calib` (5 calibration runs, `run-0` through `run-4`, per participant; 21.2 h of data in total, measured from the file headers). Source record: https://zenodo.org/records/19595833 (`10.5281/zenodo.19595833`).
 
-This BIDS dataset contains 205 recordings (205 BrainVision) from 41 subject labels, 21.2 h of data in total (measured from the file headers).
+**Scope of this release:** This release is a **calibration-only subset** of Zenodo record `10.5281/zenodo.19595833`. It includes only the calibration-phase (`calib`) BrainVision EEG recordings and excludes the main experimental phase (`test`, 174 upstream BrainVision recordings).
+
+Upstream archive description (Zenodo `10.5281/zenodo.19595833`): raw EEG recordings collected during a perceptual decision-making task involving anticipatory cues for auditory and visual stimuli (BrainVision format: `.eeg`, `.vhdr`, `.vmrk`; 1000 Hz sampling rate; 32 channels, standard 10–20 layout; reference FCz). In the upstream Zenodo archive, each participant's folder contains two phases—`calibXXXX` (calibration phase) and `testXXXX` (main experimental phase). Only the `calib` phase recordings are converted in this deposit; the `test` phase recordings remain available from the upstream Zenodo record.
 
 
 ## Citation and contact
 
-Hoxha, Isabelle, Chevallier, Sylvain, Delorme, Arnaud, Amorim, Michel-Ange. "Modality-specific predictive templates in pre-stimulus EEG activity". https://zenodo.org/records/19595833. This deposit is a signal-identical BIDS conversion of that release.
+Hoxha, Isabelle, Chevallier, Sylvain, Delorme, Arnaud, Amorim, Michel-Ange. "Modality-specific predictive templates in pre-stimulus EEG activity". https://zenodo.org/records/19595833. This deposit is a signal-identical BIDS conversion of the calibration-phase subset of that release.
 
 ## Source
 Upstream record: Modality-specific predictive templates in pre-stimulus EEG activity, https://doi.org/10.5281/zenodo.19595833 (CC-BY-4.0), retrieved 2026-12-06.
@@ -18,12 +19,12 @@ Associated publication: https://doi.org/10.1016/j.neuropsychologia.2026.109486
 Participant count: the upstream record's description states no participant count (its other files or its paper may); the 41 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
 
 ## What was converted
-- Every EEG/physiological recording in BrainVision format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
-- BrainVision files (header, marker and data file) are copied apart from file renaming and the references between the three files (anonymisation edits, if any were made, are listed below); the markers are also listed in `events.tsv`.
+- Only the calibration-phase (`calib`) BrainVision EEG recordings from the upstream Zenodo record (`10.5281/zenodo.19595833`): 205 recordings across 41 subject labels (5 `task-calib` runs, `run-0` through `run-4`, per participant), one BIDS recording per upstream calibration file. Subject, task, and run labels come from the upstream file and folder names.
+- BrainVision files (header, marker and data file) are copied apart from file renaming and the references between the three files; the markers are also listed in `events.tsv`.
 
 ## What was left out
-174 upstream recording file(s) whose path marks them as test, pilot, demo, dummy, practice or training recordings (not participants) were not converted.
-Files of the upstream record that are not recordings are not part of this deposit: everything in the 1 upstream archive(s) other than the recording files. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+- Main experimental phase (`test`) recordings: 174 upstream BrainVision recording files from the main experimental phase (labelled `test` in `10.5281/zenodo.19595833`) were not converted and are excluded from this calibration-only release. Users needing the main experimental phase should obtain those files from the upstream Zenodo record (https://doi.org/10.5281/zenodo.19595833).
+- Non-recording files of the upstream record are not part of this deposit: everything in the 1 upstream archive other than the converted calibration recording files. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
 
 ## Conversion
 
@@ -36,4 +37,4 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering 
 
 ## At a glance
 
-- 41 participant(s); 205 EEG recording(s); task(s): calib; device (sidecar): Brain Products; sampling 1000.0 Hz (conversion is signal-identical; details in Conversion above).
+- 41 participant(s); 205 EEG recording(s) (calibration-only subset; main experimental `test` phase excluded); task(s): calib (runs 0–4 per participant); device (sidecar): Brain Products; sampling 1000.0 Hz (conversion is signal-identical; details in Conversion above).

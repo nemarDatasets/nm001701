@@ -1,3 +1,6 @@
+1.0.4 2026-12-16
+  - Clarify in README that this release is a calibration-only subset (205 task-calib recordings across 41 participants; 5 runs per participant) of Zenodo 10.5281/zenodo.19595833, and accurately state that the main experimental phase (174 upstream test recordings) is excluded rather than non-participant data.
+
 1.0.3 2026-12-16
   - Regenerate 4-file derivatives/neuralreport/ bundle in regular Git.
 
