@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Modality-specific predictive templates in pre-stimulus EEG activity",
-  "description": "Raw 32-channel EEG recordings from 41 participants performing a perceptual decision-making task with anticipatory cues for auditory and visual stimuli. The dataset supports investigation of modality-specific predictive templates in pre-stimulus neural activity. It is a signal-identical BIDS conversion of a Zenodo release and totals about 21 hours of BrainVision data.",
-  "methods_description": "EEG was recorded in BrainVision format at 1000 Hz from 32 channels in the standard 10-20 layout, referenced to FCz, using Brain Products hardware. Each participant completed a calibration phase (4 blocks) and a main test phase (3 blocks). Event markers are provided in events.tsv.",
+  "description": "Raw 32-channel EEG recordings (BrainVision, 1000 Hz) from 41 participants performing a perceptual decision-making task with anticipatory cues for auditory and visual stimuli, used to study modality-specific predictive templates in pre-stimulus activity. This BIDS release is a calibration-only subset (5 calibration runs per participant, 205 recordings) of the original Zenodo deposit. The main experimental phase recordings are not included and remain available from the upstream record.",
+  "methods_description": "EEG was recorded with a Brain Products system at 1000 Hz using 32 channels in a standard 10-20 layout, referenced to FCz. Participants completed a calibration phase (5 runs) preceding the main perceptual decision-making task with auditory and visual anticipatory cues.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -58,13 +58,13 @@
       "term": "perceptual decision-making"
     },
     {
-      "term": "anticipatory cues"
-    },
-    {
       "term": "auditory perception"
     },
     {
       "term": "visual perception"
+    },
+    {
+      "term": "anticipatory cues"
     }
   ],
   "related_identifiers": [
@@ -112,5 +112,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "a775f57c744d67a2607b7ddd38d00df9010be623892a2c17d50c6d3ad5fbd1a8"
+  "source_hash": "b90f27cbe2878ca1448797fac19689e7d1e9f59b365666f2314bcce36483e31f"
 }
