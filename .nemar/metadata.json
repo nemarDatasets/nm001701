@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Modality-specific predictive templates in pre-stimulus EEG activity",
+  "description": "Raw 32-channel EEG recordings from 41 participants performing a perceptual decision-making task with anticipatory cues for auditory and visual stimuli. The dataset supports investigation of modality-specific predictive templates in pre-stimulus neural activity. It is a signal-identical BIDS conversion of a Zenodo release and totals about 21 hours of BrainVision data.",
+  "methods_description": "EEG was recorded in BrainVision format at 1000 Hz from 32 channels in the standard 10-20 layout, referenced to FCz, using Brain Products hardware. Each participant completed a calibration phase (4 blocks) and a main test phase (3 blocks). Event markers are provided in events.tsv.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Hoxha, Isabelle": {
       "orcid": "0000-0003-4885-5473",
@@ -39,6 +44,29 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "prediction"
+    },
+    {
+      "term": "pre-stimulus activity"
+    },
+    {
+      "term": "perceptual decision-making"
+    },
+    {
+      "term": "anticipatory cues"
+    },
+    {
+      "term": "auditory perception"
+    },
+    {
+      "term": "visual perception"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.19595833",
@@ -66,14 +94,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Modality-specific predictive templates in pre-stimulus EEG activity",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "8.83 GB (412 files)"
   ],
@@ -87,30 +112,5 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "Raw EEG recordings from 41 participants performing a perceptual decision-making task with anticipatory cues for auditory and visual stimuli. The dataset supports investigation of modality-specific predictive templates in pre-stimulus neural activity. Data are provided in BIDS format, converted from the original Zenodo release without altering the signal values.",
-  "methods_description": "EEG was recorded with a Brain Products system using 32 channels in the standard 10-20 layout, referenced to FCz, at a 1000 Hz sampling rate. Each participant completed a calibration phase (4 blocks) and a main test phase (3 blocks). Data are stored in BrainVision format.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "prediction"
-    },
-    {
-      "term": "pre-stimulus activity"
-    },
-    {
-      "term": "perceptual decision-making"
-    },
-    {
-      "term": "anticipatory cues"
-    },
-    {
-      "term": "auditory perception"
-    },
-    {
-      "term": "visual perception"
-    }
-  ],
-  "source_hash": "6bcf052d9f43205ef7d60f06f5db0cdd79d741c016684dbeb20f95005d229d79"
+  "source_hash": "a775f57c744d67a2607b7ddd38d00df9010be623892a2c17d50c6d3ad5fbd1a8"
 }
