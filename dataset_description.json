@@ -21,8 +21,8 @@
     "https://doi.org/10.1101/2023.09.27.559806"
   ],
   "EthicsApprovals": [
-    "The experiment was approved by the Comité d'Ethique de la Recherche Paris-Saclay, under the application number 321. (elsevier_xml:10.1016/j.neuropsychologia.2026.109486)"
+    "The experiment was approved by the Comit\u00e9 d'Ethique de la Recherche Paris-Saclay, under the application number 321. (elsevier_xml:10.1016/j.neuropsychologia.2026.109486)"
   ],
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }
