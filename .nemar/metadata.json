@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Modality-specific predictive templates in pre-stimulus EEG activity",
-  "description": "Raw 32-channel EEG recordings (BrainVision, 1000 Hz) from 41 participants performing a perceptual decision-making task with anticipatory cues for auditory and visual stimuli, used to study modality-specific predictive templates in pre-stimulus activity. This BIDS release is a calibration-only subset (5 calibration runs per participant, 205 recordings) of the original Zenodo deposit. The main experimental phase recordings are not included and remain available from the upstream record.",
-  "methods_description": "EEG was recorded with a Brain Products system at 1000 Hz using 32 channels in a standard 10-20 layout, referenced to FCz. Participants completed a calibration phase (5 runs) preceding the main perceptual decision-making task with auditory and visual anticipatory cues.",
+  "description": "Raw EEG recordings from a perceptual decision-making study using anticipatory cues for auditory and visual stimuli, investigating modality-specific predictive templates in pre-stimulus activity. This release is a calibration-only BIDS subset covering 41 participants and 205 recordings (five calibration runs per participant). The upstream Zenodo archive contains 42 source folders; one folder was omitted during conversion. The main experimental phase is available from the upstream Zenodo record.",
+  "methods_description": "EEG was recorded with a Brain Products system at 1000 Hz using 32 channels in a standard 10-20 layout, referenced to FCz. Data are in BrainVision format. Each participant completed five calibration runs, and markers are also listed in events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -112,5 +112,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "b90f27cbe2878ca1448797fac19689e7d1e9f59b365666f2314bcce36483e31f"
+  "source_hash": "106c44d33937d7189d65dbdae4c082c254e0d4a04f64d8b42a2d358459104ab5"
 }
