@@ -38,3 +38,7 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering 
 ## At a glance
 
 - 41 participant(s); 205 EEG recording(s) (calibration-only subset; main experimental `test` phase excluded); task(s): calib (runs 0–4 per participant); device (sidecar): Brain Products; sampling 1000.0 Hz (conversion is signal-identical; details in Conversion above).
+
+## Calibration Inventory
+
+The pinned Zenodo archive contains 42 source folders (210 calibration headers across suffixes `0000`–`0004`). This BIDS conversion includes 205 calibration-phase recordings across 41 participant labels; 1 source folder was omitted during conversion.
