@@ -1,4 +1,4 @@
-1.0.4 2026-12-18
+1.0.4 2026-12-19
   - Clarify in README that this release is a calibration-only subset (205 task-calib recordings across 41 participants; 5 runs per participant) of Zenodo 10.5281/zenodo.19595833, and accurately state that the main experimental phase (174 upstream test recordings) is excluded rather than non-participant data.
 
 1.0.3 2026-12-16
@@ -18,3 +18,4 @@
 
 1.0.0 2026-12-06
   - NEMAR BIDS conversion of Modality-specific predictive templates in pre-stimulus EEG activity (DOI 10.5281/zenodo.19595833): recordings converted without altering the signals.
+  - Confirmed 41/42 calibration folders (205/210 headers) in README.
