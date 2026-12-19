@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Modality-specific predictive templates in pre-stimulus EEG activity",
-  "description": "Raw EEG recordings from a perceptual decision-making study using anticipatory cues for auditory and visual stimuli, investigating modality-specific predictive templates in pre-stimulus activity. This release is a calibration-only BIDS subset covering 41 participants and 205 recordings (five calibration runs per participant). The upstream Zenodo archive contains 42 source folders; one folder was omitted during conversion. The main experimental phase is available from the upstream Zenodo record.",
-  "methods_description": "EEG was recorded with a Brain Products system at 1000 Hz using 32 channels in a standard 10-20 layout, referenced to FCz. Data are in BrainVision format. Each participant completed five calibration runs, and markers are also listed in events.tsv.",
+  "description": "Raw 32-channel EEG recorded during a perceptual decision-making task in which anticipatory cues preceded auditory or visual stimuli, used to study modality-specific predictive templates in pre-stimulus activity. This release is a calibration-only subset containing 205 BrainVision recordings (five calibration runs) from 41 participant labels, converted to BIDS without altering signal values. The upstream archive contains 42 calibration source folders; 1 source folder was omitted during conversion. The main experimental phase is available from the upstream Zenodo record.",
+  "methods_description": "EEG was recorded with a Brain Products system at 1000 Hz from 32 channels in a standard 10-20 layout, referenced to FCz. Each participant completed a calibration phase of five runs and a main experimental phase. Only the calibration recordings are included here.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -49,22 +49,22 @@
       "term": "EEG"
     },
     {
-      "term": "prediction"
-    },
-    {
       "term": "pre-stimulus activity"
     },
     {
+      "term": "predictive templates"
+    },
+    {
       "term": "perceptual decision-making"
+    },
+    {
+      "term": "anticipatory cues"
     },
     {
       "term": "auditory perception"
     },
     {
       "term": "visual perception"
-    },
-    {
-      "term": "anticipatory cues"
     }
   ],
   "related_identifiers": [
@@ -81,7 +81,7 @@
     {
       "identifier": "10.1101/2023.09.27.559806",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001701",
@@ -112,5 +112,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "106c44d33937d7189d65dbdae4c082c254e0d4a04f64d8b42a2d358459104ab5"
+  "source_hash": "98b329ef8d47b75ed6c210937ce833a740ad248afbffd0ad7e04e7b13172c638"
 }
